@@ -19,7 +19,7 @@
 | 9. Enter the cancellation period | 10. system save the data until the verification | 
 | 11. Click send request to admin | 12. system save the data and create playground |
 
-### Exception Flow 1: 1a. The user enters wrong login patterns
+### Exception Flow 1: 1a. The user don't enter one filed
 | Actor Actions | System Response |
 | --- | --- |
 | 1. User don't enter one filed from inputs fields | 2. The system send message please enter this field |
