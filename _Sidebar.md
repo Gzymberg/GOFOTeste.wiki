@@ -6,6 +6,8 @@
 
 [• Class Diagram ](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Class-Diagram)
 
+[• Prototypes ](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Prototypes)
+
 ## Use Cases Specifications
 
 [• UC01 - Registration for the users ](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/UC01-%E2%80%90-Registration-for-the-users)
