@@ -12,21 +12,14 @@
 
 | Actor Actions | System Response |
 | --- | --- |
-| 1. user Enter the name | | 
-| | 2. system save the data until the verification |
-| 3. user Enter the email | |
-| | 4. system save the data until the verification |
-| 5. user Enter password | |
-| | 6. system save the data until the verification |
-| 7. user Enter the number | |
-| | 8. system save the data until the verification |
-| 9. user Enter the default location | | 
-| | 10. system save the data until the verification | 
-| 11. user will click submmit | |
-| | 12. system save the data |
+| 1. user Enter the name | 2. system save the data until the verification | 
+| 3. user Enter the email | 4. system save the data until the verification |
+| 5. user Enter password | 6. system save the data until the verification |
+| 7. user Enter the number | 8. system save the data until the verification |
+| 9. user Enter the default location | 10. system save the data until the verification | 
+| 11. user will click submmit | 12. system save the data |
 
 ### Exception Flow 1: 1a. The user enters wrong login patterns
 | Actor Actions | System Response |
 | --- | --- |
-| 1. user enter numbers in the name or wrong mail domain | |
-| | 2. The system refuse to take the wrong data |
+| 1. user enter numbers in the name or wrong mail domain | 2. The system refuse to take the wrong data |
