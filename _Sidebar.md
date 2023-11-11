@@ -35,3 +35,5 @@
 [• UC06 - Search for Playground](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Search-for-Playground)
 
 [• UC07 - Reporting](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Reporting)
+
+[• UC08 - Create Team](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Create-Team)
