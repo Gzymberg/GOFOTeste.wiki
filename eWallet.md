@@ -15,7 +15,7 @@
 | 1. The player write the id and the password | 2. The system check the id and the password |
 | 3. the player send the money of the booking | 4. The system check the amount of money and sent it the playground owner account |
 
-### Exception Flow 1: 2a. Player select unavaiable playground
+### Exception Flow 1: 2a. Player enter wrong password or id
 
 | Actor Actions | System Response |
 | --- | --- |
