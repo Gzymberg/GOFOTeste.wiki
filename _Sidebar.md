@@ -12,6 +12,8 @@
 
 [• State Diagram ](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/State-Diagram)
 
+[• Sequence Diagram Add Playground ](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Sequence-Diagram-%E2%80%90-Add-Playground)
+
 ## Use Cases Specifications
 
 [• UC01 - Registration for the users ](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/UC01-%E2%80%90-Registration-for-the-users)
