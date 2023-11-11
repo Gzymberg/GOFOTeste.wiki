@@ -1,7 +1,7 @@
 | Title | Info |
 | --- | --- |
-| User Story ID | UC #01 |
-| User Story Name | Registration for the users |
+| Use Case ID | UC #01 |
+| Use Case Name | Registration for the users |
 | Actors | Player, playground owner |
 | Description | As a Player, playground owner I like to be able to enter my information's to create my profile so i will add my name, id, password, e-mail, phone number and default location as my information's to have profile. |
 | Per Condition | Users information's to register in system |
