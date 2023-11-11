@@ -7,3 +7,5 @@
 [• UC01 - Registration for the users ](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/UC01-%E2%80%90-Registration-for-the-users)
 
 [• UC02 - Registration for the playground ](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/UC02-%E2%80%90-Registration-for-the-playground)
+
+[• UC03 - Cancel booking ](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Cancel-booking)
