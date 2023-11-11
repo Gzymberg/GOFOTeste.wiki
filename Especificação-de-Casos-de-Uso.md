@@ -6,7 +6,7 @@
 | Description | As a Player, playground owner I like to be able to enter my information's to create my profile so i will add my name, id, password, e-mail, phone number and default location as my information's to have profile. |
 | Per Condition | Users information's to register in system |
 | Post Condition | User profile page |
-| Acceptance Criteria || Given l'm on the Sign-up page, when I fill in the "Username" and "Password" and "e-mail" and another fields with my authentication credentials and i click the Sign - up button Then the s stem will create rofile for me |
+| Acceptance Criteria | Given l'm on the Sign-up page, when I fill in the "Username" and "Password" and "e-mail" and another fields with my authentication credentials and i click the Sign - up button Then the s stem will create rofile for me |
 
 ### Main Flow
 
