@@ -1,4 +1,4 @@
-## Casos de Uso
+## Use Cases
 
 [• Diagrama de Casos de Uso](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Diagrama-de-Casos-de-Uso)
 
