@@ -33,3 +33,5 @@
 [• UC05 - eWallet](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/eWallet)
 
 [• UC06 - Search for Playground](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Search-for-Playground)
+
+[• UC07 - Reporting](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Reporting)
