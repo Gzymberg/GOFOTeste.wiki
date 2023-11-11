@@ -23,3 +23,12 @@
 | Actor Actions | System Response |
 | --- | --- |
 | 1. user enter numbers in the name or wrong mail domain | 2. The system refuse to take the wrong data |
+
+### Data Dictionary
+
+| Element Label | Type/length | Data Validation/Business Rule |
+| --- | --- | --- |
+| Username | String/15 | Check Username Type |
+| Password | String/20 | Check Password Rules (Should Have @, # ...)|
+| Email | String/20 | Check Email Should have (@example.com) |
+| Phone | Integer/12 | Check filed have numbers or not |
