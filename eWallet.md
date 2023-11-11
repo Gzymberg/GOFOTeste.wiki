@@ -1,6 +1,6 @@
 | Title | Info |
 | --- | --- |
-| Use Case ID | UC #03 |
+| Use Case ID | UC #05 |
 | Use Case Name | EWallet |
 | Actors | Player, playground owner |
 | Description | As a player, playground owner i like to be able to give the playground owner the money of booking so i will pay the money by ewallet |
