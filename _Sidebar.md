@@ -16,7 +16,7 @@
 
 [• Sequence Diagram Booking ](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Sequence-Diagram-%E2%80%90-Booking)
 
-[• Sequence Diagram Create Team ]
+[• Sequence Diagram Create Team ](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Sequence-Diagram-%E2%80%90-Create-Team)
 
 [• Sequence Diagram Register ]
 
