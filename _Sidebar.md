@@ -1,4 +1,4 @@
-## Use Cases
+## GOFO - Menu
 
 [• Use Case Diagram ](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Use-Case-Diagram)
 
