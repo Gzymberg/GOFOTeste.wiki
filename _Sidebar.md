@@ -18,7 +18,7 @@
 
 [• Sequence Diagram Create Team ](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Sequence-Diagram-%E2%80%90-Create-Team)
 
-[• Sequence Diagram Register ]
+[• Sequence Diagram Register ](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Sequence-Diagram-%E2%80%90-Register)
 
 ## Use Cases Specifications
 
