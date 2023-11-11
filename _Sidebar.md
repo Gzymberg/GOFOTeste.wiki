@@ -2,6 +2,8 @@
 
 [• Use Case Diagram ](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Use-Case-Diagram)
 
+[• Actors Catalog ](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Actors-Catalog)
+
 ## Use Cases Specifications
 
 [• UC01 - Registration for the users ](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/UC01-%E2%80%90-Registration-for-the-users)
