@@ -1,6 +1,6 @@
 | Title | Info |
 | --- | --- |
-| Use Case ID | UC #03 |
+| Use Case ID | UC #04 |
 | Use Case Name | Booking |
 | Actors | Player |
 | Description | As a player i like to be able to the playground booking so I will choose the available playground and the free time slot that is free on the system and status is available, and will invite my team by email |
