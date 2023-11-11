@@ -29,3 +29,5 @@
 [• UC03 - Cancel booking ](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Cancel-booking)
 
 [• UC04 - Booking ](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Booking)
+
+[• UC05 - eWallet](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/eWallet)
