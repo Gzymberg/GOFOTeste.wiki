@@ -27,3 +27,5 @@
 [• UC02 - Registration for the playground ](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/UC02-%E2%80%90-Registration-for-the-playground)
 
 [• UC03 - Cancel booking ](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Cancel-booking)
+
+[• UC04 - Booking ](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Booking)
