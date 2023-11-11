@@ -1,6 +1,6 @@
 ## Use Cases
 
-[• Use Case Diagram ](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Diagrama-de-Casos-de-Uso)
+[• Use Case Diagram ](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Use-Case-Diagram)
 
 ## Use Cases Especifications
 
