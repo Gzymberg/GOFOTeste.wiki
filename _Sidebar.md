@@ -10,6 +10,8 @@
 
 [• Class Diagram ](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Class-Diagram)
 
+[• State Diagram ](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/State-Diagram)
+
 ## Use Cases Specifications
 
 [• UC01 - Registration for the users ](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/UC01-%E2%80%90-Registration-for-the-users)
