@@ -4,9 +4,11 @@
 
 [• Actors Catalog ](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Actors-Catalog)
 
-[• Class Diagram ](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Class-Diagram)
-
 [• Prototypes ](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Prototypes)
+
+## Object Oriented Design
+
+[• Class Diagram ](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Class-Diagram)
 
 ## Use Cases Specifications
 
