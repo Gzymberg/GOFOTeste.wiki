@@ -1,3 +1,3 @@
 # GOFO - Menu
 
-[• Diagrama de Casos de Uso](https://github.com/Kawexds/ticketMachine/wiki/Engenharia-de-Requisitos)
+[• Diagrama de Casos de Uso](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Diagrama-de-Casos-de-Uso)
