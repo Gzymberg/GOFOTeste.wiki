@@ -1,31 +1,32 @@
-| Título | Descrição |
+| Title | Info |
 | --- | --- |
-| Identificador | CSU01 |
-| Nome | Inserir dinheiro |
-| Atores | Cliente |
-| Sumário | Uma quantia de dinheiro é inserida na máquina. É importante ressaltar que essa quantia sempre é representada por uma única nota de papel-moeda |
-| Complexidade | Médio |
-| Regras de Negócio | N/D |
-| Pré-condições | N/D|
-| Pós-condição | O valor inserido é adicionado ao saldo total disponível. |
-| Pontos de Inclusão | N/D |
-| Pontos de Extensão | N/D |
+| User Story ID | UC #01 |
+| User Story Name | Registration for the users |
+| Actors | Player, playground owner |
+| Description | As a Player, playground owner I like to be able to enter my information's to create my profile so i will add my name, id, password, e-mail, phone number and default location as my information's to have profile. |
+| Per Condition | Users information's to register in system |
+| Post Condition | User profile page |
+| Acceptance Criteria || Given l'm on the Sign-up page, when I fill in the "Username" and "Password" and "e-mail" and another fields with my authentication credentials and i click the Sign - up button Then the s stem will create rofile for me |
 
-### Fluxo Principal
+### Main Flow
 
-| Ações do Ator | Ações do Sistema |
+| Actor Actions | System Response |
 | --- | --- |
-| 1. O Cliente insere uma nota de papelmoeda. | |
-| | 2. O Sistema mostra uma mensagem informando para o Cliente aguardar alguns instantes. |
-| | 3. O Sistema valida a nota de papel-moeda inserida. |
-| | 4. O Sistema adiciona o valor ao saldo disponível.|
-| | 5. O Sistema informa que a nota de papelmoeda foi aceita. |
-| | 6. O sistema informa o saldo atual. Caso de Uso é encerrado. |
+| 1. user Enter the name | | 
+| | 2. system save the data until the verification |
+| 3. user Enter the email | |
+| | 4. system save the data until the verification |
+| 5. user Enter password | |
+| | 6. system save the data until the verification |
+| 7. user Enter the number | |
+| | 8. system save the data until the verification |
+| 9. user Enter the default location | | 
+| | 10. system save the data until the verification | 
+| 11. user will click submmit | |
+| | 12. system save the data |
 
-### Fluxo de Exceção 1: 3a. O Sistema não valida a nota de papel-moeda.
-| Ações do Ator | Ações do Sistema |
+### Exception Flow 1: 1a. The user enters wrong login patterns
+| Actor Actions | System Response |
 | --- | --- |
-| | 1. O Sistema devolve a nota de papelmoeda. |
-| | 2. Enquanto o Cliente não retirar a nota de papel-moeda, o Sistema informa que a nota de papel-moeda é inválida |
-| 3. O Cliente retira a nota de papel-moeda. | |
-| | 4. Volta ao passo 6 do Fluxo Principal. |
+| 1. user enter numbers in the name or wrong mail domain | |
+| | 2. The system refuse to take the wrong data |
