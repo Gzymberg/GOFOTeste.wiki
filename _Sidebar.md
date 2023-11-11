@@ -14,6 +14,12 @@
 
 [• Sequence Diagram Add Playground ](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Sequence-Diagram-%E2%80%90-Add-Playground)
 
+[• Sequence Diagram Booking ](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Sequence-Diagram-%E2%80%90-Booking)
+
+[• Sequence Diagram Create Team ]
+
+[• Sequence Diagram Register ]
+
 ## Use Cases Specifications
 
 [• UC01 - Registration for the users ](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/UC01-%E2%80%90-Registration-for-the-users)
