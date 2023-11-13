@@ -19,7 +19,7 @@
 | Actor Actions | System Response |
 | --- | --- |
 | 1-The player asks the system to search for playground |2- The system replay no playgrounds nearest you. |
-| * | 3-System Show all playgrounds that in database. |
+|  | 3-System Show all playgrounds that in database. |
 
 ### Data Dictionary
 
