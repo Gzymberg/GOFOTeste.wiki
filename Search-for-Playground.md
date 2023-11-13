@@ -12,14 +12,14 @@
 
 | Actor Actions | System Response |
 | --- | --- |
-| 1-The player asks the system to search for playground | 2-AppIication must allow player to view available playgrounds and its time slots near him or in specific area or all.. |
+| 1. The player asks the system to search for playground | 2. AppIication must allow player to view available playgrounds and its time slots near him or in specific area or all.. |
 
 ### Exception Flow 2a: The system doesn't find any playground near to the player's location
 
 | Actor Actions | System Response |
 | --- | --- |
-| 1-The player asks the system to search for playground |2- The system replay no playgrounds nearest you. |
-|  | 3-System Show all playgrounds that in database. |
+| 1. The player asks the system to search for playground |2. The system replay no playgrounds nearest you. |
+|  | 3. System Show all playgrounds that in database. |
 
 ### Data Dictionary
 
