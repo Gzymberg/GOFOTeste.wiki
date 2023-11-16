@@ -6,6 +6,8 @@
 
 [• Prototype - Registration for the Users](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Prototype-%E2%80%90-Registration-for-the-Users)
 
+[• Prototype - Registration for the Playground](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Prototype-%E2%80%90-Registration-for-the-playground)
+
 ## Object Oriented Design
 
 [• Class Diagram ](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Class-Diagram)
