@@ -4,6 +4,8 @@
 
 [• Actors Catalog ](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Actors-Catalog)
 
+[• Navigation Map](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Navigation-Map)
+
 
 ## Object Oriented Design
 
