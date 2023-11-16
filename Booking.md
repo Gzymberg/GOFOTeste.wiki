@@ -21,12 +21,3 @@
 | --- | --- |
 | 1. The player choose unavailable playground | 2. The system refuse to book the playground and offer another one |
 | 3. The player invite his team by wrong email | 4. The system refuse to invite because the wrong email |
-
-### Data Dictionary
-
-| Element Label | Type/length | Data Validation/Business Rule |
-| --- | --- | --- |
-| Name | String/50 | Check filed have string or not |
-| Owner Phone | Integer/50 | Check filed have numbers or another type |
-| Price per Hour | Integer/100 | Check value or not |
-| Avaiable Slots | Integer/100 | Check type |
