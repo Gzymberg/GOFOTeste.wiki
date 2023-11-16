@@ -23,9 +23,3 @@
 | 1. player view player profile |  |
 | 2. player add his player to his team | 3. System Send mail to this member. |
 |  | 4. System don't respond replay from this player so it don't send replay to the team leader. |
-
-### Data Dictionary
-
-| Element Label | Type/length | Data Validation/Business Rule |
-| --- | --- | --- |
-| | | |
