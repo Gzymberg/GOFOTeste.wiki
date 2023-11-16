@@ -18,6 +18,8 @@
 
 [• Prototype - Reporting](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Prototype-%E2%80%90-Reporting)
 
+[• Prototype - Create Team](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Prototype-%E2%80%90-Create-Team)
+
 ## Object Oriented Design
 
 [• Class Diagram ](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Class-Diagram)
