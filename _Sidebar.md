@@ -4,6 +4,8 @@
 
 [• Software Scope ](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Software-Scope)
 
+[• Definitions ](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Definitions,-acronyms,-and-abbreviations)
+
 [• Use Case Diagram ](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Use-Case-Diagram)
 
 [• Actors Catalog ](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Actors-Catalog)
