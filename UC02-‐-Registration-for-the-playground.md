@@ -23,14 +23,3 @@
 | Actor Actions | System Response |
 | --- | --- |
 | 1. User don't enter one filed from inputs fields | 2. The system send message please enter this field |
-
-### Data Dictionary
-
-| Element Label | Type/length | Data Validation/Business Rule |
-| --- | --- | --- |
-| Playground Name | String/50 | Check filed have string or not |
-| Phone | Integer/50 | Check filed have numbers or another type |
-| Location | String/100 | Check value or not |
-| Size | Integer/10 | Check size type |
-| Avaiable Hours| Integer/200 | Check avaiable hours should be (dd/mm/yy) format |
-| Price per hour | Integer/12 | Check filed have numbers or not |
