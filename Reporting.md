@@ -21,9 +21,3 @@
 | --- | --- |
 | 1. The player asks the system to search for playground | 2. The system replay no playgrounds nearest you. |
 | | 3. Admin can't solve problem so system send message to player problem is not solved and admin can delete this playground.  |
-
-### Data Dictionary
-
-| Element Label | Type/length | Data Validation/Business Rule |
-| --- | --- | --- |
-| Problem description | String/500 | Check filed have strings |
