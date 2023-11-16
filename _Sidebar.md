@@ -10,6 +10,8 @@
 
 [• Prototype - Cancel Booking](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Prototype-%E2%80%90-Cancel-Booking)
 
+[• Prototype - Booking](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Prototype-%E2%80%90-Booking)
+
 ## Object Oriented Design
 
 [• Class Diagram ](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Class-Diagram)
