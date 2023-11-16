@@ -14,6 +14,8 @@
 
 [• Prototype - eWallet](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Prototype-%E2%80%90-eWallet)
 
+[• Prototype - Search for Playground](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Prototype-%E2%80%90-Search-for-Playground)
+
 ## Object Oriented Design
 
 [• Class Diagram ](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Class-Diagram)
