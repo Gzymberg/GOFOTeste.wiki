@@ -8,6 +8,8 @@
 
 [• Non Functional Requirements](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Non-Functional-Requirements)
 
+[• Functional Requirements](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Functional-Requirements)
+
 
 ## Object Oriented Design
 
