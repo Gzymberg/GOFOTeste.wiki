@@ -16,6 +16,8 @@
 
 [• Prototype - Search for Playground](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Prototype-%E2%80%90-Search-for-Playground)
 
+[• Prototype - Reporting](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Prototype-%E2%80%90-Reporting)
+
 ## Object Oriented Design
 
 [• Class Diagram ](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Class-Diagram)
