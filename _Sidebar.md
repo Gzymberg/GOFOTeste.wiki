@@ -8,6 +8,8 @@
 
 [• Prototype - Registration for the Playground](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Prototype-%E2%80%90-Registration-for-the-playground)
 
+[• Prototype - Cancel Booking](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Prototype-%E2%80%90-Cancel-Booking)
+
 ## Object Oriented Design
 
 [• Class Diagram ](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Class-Diagram)
