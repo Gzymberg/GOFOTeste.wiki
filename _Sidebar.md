@@ -10,10 +10,9 @@
 
 [• Navigation Map](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Navigation-Map)
 
-[• Non Functional Requirements](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Non-Functional-Requirements)
-
 [• Functional Requirements](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Functional-Requirements)
 
+[• Non Functional Requirements](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Non-Functional-Requirements)
 
 ## Object Oriented Design
 
