@@ -37,3 +37,7 @@
 [• UC07 - Reporting](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Reporting)
 
 [• UC08 - Create Team](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Create-Team)
+
+## Prototypes
+
+[• Prototype - Registration for the Users](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Prototype-%E2%80%90-Registration-for-the-Users)
