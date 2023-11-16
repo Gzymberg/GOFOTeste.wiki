@@ -12,5 +12,5 @@
 by the hours and date he selects.
 12. Administrator Updating the Status of the booked slot(s) so no one else can book
 13. Player send invitation to his team members via email
-14, Player create a team: enter individual names (Other players) and emails
+14. Player create a team: enter individual names (Other players) and emails
 15. Player cancel a booking (within the cancellation period).
