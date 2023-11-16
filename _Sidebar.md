@@ -4,21 +4,6 @@
 
 [• Actors Catalog ](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Actors-Catalog)
 
-[• Prototype - Registration for the Users](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Prototype-%E2%80%90-Registration-for-the-Users)
-
-[• Prototype - Registration for the Playground](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Prototype-%E2%80%90-Registration-for-the-playground)
-
-[• Prototype - Cancel Booking](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Prototype-%E2%80%90-Cancel-Booking)
-
-[• Prototype - Booking](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Prototype-%E2%80%90-Booking)
-
-[• Prototype - eWallet](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Prototype-%E2%80%90-eWallet)
-
-[• Prototype - Search for Playground](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Prototype-%E2%80%90-Search-for-Playground)
-
-[• Prototype - Reporting](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Prototype-%E2%80%90-Reporting)
-
-[• Prototype - Create Team](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Prototype-%E2%80%90-Create-Team)
 
 ## Object Oriented Design
 
@@ -53,5 +38,21 @@
 [• UC08 - Create Team](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Create-Team)
 
 
+## Prototypes
 
+[• Prototype - Registration for the Users](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Prototype-%E2%80%90-Registration-for-the-Users)
+
+[• Prototype - Registration for the Playground](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Prototype-%E2%80%90-Registration-for-the-playground)
+
+[• Prototype - Cancel Booking](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Prototype-%E2%80%90-Cancel-Booking)
+
+[• Prototype - Booking](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Prototype-%E2%80%90-Booking)
+
+[• Prototype - eWallet](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Prototype-%E2%80%90-eWallet)
+
+[• Prototype - Search for Playground](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Prototype-%E2%80%90-Search-for-Playground)
+
+[• Prototype - Reporting](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Prototype-%E2%80%90-Reporting)
+
+[• Prototype - Create Team](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Prototype-%E2%80%90-Create-Team)
 
