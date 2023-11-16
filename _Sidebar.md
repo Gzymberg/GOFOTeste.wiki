@@ -12,6 +12,8 @@
 
 [• Prototype - Booking](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Prototype-%E2%80%90-Booking)
 
+[• Prototype - eWallet](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Prototype-%E2%80%90-eWallet)
+
 ## Object Oriented Design
 
 [• Class Diagram ](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Class-Diagram)
