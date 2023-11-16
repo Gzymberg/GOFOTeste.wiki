@@ -1,5 +1,7 @@
 ## GOFO - Menu
 
+[• Software Purpose ](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Software-Purpose)
+
 [• Use Case Diagram ](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Use-Case-Diagram)
 
 [• Actors Catalog ](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Actors-Catalog)
