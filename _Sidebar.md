@@ -4,7 +4,7 @@
 
 [• Actors Catalog ](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Actors-Catalog)
 
-[• Prototypes ](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Prototypes)
+[• Prototype - Registration for the Users](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Prototype-%E2%80%90-Registration-for-the-Users)
 
 ## Object Oriented Design
 
@@ -38,6 +38,6 @@
 
 [• UC08 - Create Team](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Create-Team)
 
-## Prototypes
 
-[• Prototype - Registration for the Users](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Prototype-%E2%80%90-Registration-for-the-Users)
+
+
