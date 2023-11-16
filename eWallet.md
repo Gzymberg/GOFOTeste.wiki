@@ -21,9 +21,3 @@
 | --- | --- |
 | 1. The player write wrong password or id | 2. The system asks enter your id and your|
 | 3. The player send the money but not enough password again | 4. The system refuse the booking and asks you that you should have enough money to the booking the playground |
-
-### Data Dictionary
-
-| Element Label | Type/length | Data Validation/Business Rule |
-| --- | --- | --- |
-| Balance | String/50 | Check filed have numbers or another type|
