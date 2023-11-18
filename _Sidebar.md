@@ -77,3 +77,5 @@
 
 [Use Case UC03 - Test](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Use-Case-UC%2303-%E2%80%90-Test)
 
+[Use Case UC04 - Test](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Use-Case-UC%2304-%E2%80%90-Test)
+
