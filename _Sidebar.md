@@ -67,3 +67,7 @@
 
 [• Prototype - Create Team](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Prototype-%E2%80%90-Create-Team)
 
+## Use Case Tests
+
+[Use Case UC01 - Test](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Use-Case-UC%2301-%E2%80%90-Test)
+
