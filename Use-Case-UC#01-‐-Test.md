@@ -15,4 +15,4 @@
 | Phone Number | valid | valid |
 | Location | valid | valid |
 | Buttom | Continue | Continue |
-| Post Condition | Player/Owner profile Screen | ERROR: invalid type "name" |
+| Post Condition | User profile page | ERROR: invalid type "name" |
