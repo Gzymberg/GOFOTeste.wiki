@@ -46,7 +46,7 @@
 
 [• UC07 - Reporting](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Reporting)
 
-[• UC08 - Create Team](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Create-Team)
+[• UC07 - Create Team](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Create-Team)
 
 
 ## Prototypes
