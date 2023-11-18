@@ -1,6 +1,6 @@
 | Title | Info |
 | --- | --- |
-| Use Case ID | UC #07 |
+| Use Case ID | UC #08 |
 | Use Case Name | Create Team|
 | Actors | Player |
 | Description | As a player i like to be able create team so I select team members and send mails |
