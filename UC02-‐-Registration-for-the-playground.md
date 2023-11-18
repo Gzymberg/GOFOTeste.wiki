@@ -14,7 +14,7 @@
 | --- | --- |
 | 1. Enter the location | 2. system save the data until the verification | 
 | 3. Enter the size| 4. system save the data until the verification |
-| 5. Enter the avaiable hours | 6. system save the data until the verification |
+| 5. Enter the available hours | 6. system save the data until the verification |
 | 7. Enter the price per hour | 8. system save the data until the verification |
 | 9. Enter the cancellation period | 10. system save the data until the verification | 
 | 11. Click send request to admin | 12. system save the data and create playground |
