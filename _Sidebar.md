@@ -1,5 +1,7 @@
 ## GOFO - Menu
 
+[• Main informations ](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/GOFO-%E2%80%90-Main-Informations)
+
 [• Software Purpose ](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Software-Purpose)
 
 [• Software Scope ](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Software-Scope)
