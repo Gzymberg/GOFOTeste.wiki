@@ -14,4 +14,5 @@
 | Time | free | free | free |
 | Emails | valid  | valid | invalid |
 | Buttom | Book | Book | Book |
-| Post Condition | Successfull Message | Message informing that the playground is not available and offering another one | Message informing that the email is not correct |
+| Post Condition | Successfull Message 
+Payment Screen | Message informing that the playground is not available and offering another one | Message informing that the email is not correct |
