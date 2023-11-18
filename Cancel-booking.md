@@ -19,4 +19,4 @@
 ### Exception Flow 1: 2a. The system fail on cancel the booking
 | Actor Actions | System Response |
 | --- | --- |
-| 1. Player asks cancel his booking | 2. The system search if the period is finished he system cannot cancel or update |
+| 1. Player asks cancel his booking | 2. The system search if the period is finished the system cannot cancel or update |
