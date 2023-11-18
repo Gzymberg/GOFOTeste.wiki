@@ -15,4 +15,4 @@
 | Price per Hour | valid | valid |
 | Cancellation Period| valid | valid |
 | Buttom | Send request to admin | Send request to admin |
-| Post Condition | Success | ERROR: "Please enter the "location" |
+| Post Condition | Playground information page | ERROR: "Please enter the "location" |
