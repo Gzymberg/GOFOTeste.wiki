@@ -14,4 +14,4 @@
 | Cancellation Period | Not passed | Passed |
 | Booking Day | valid | valid |
 | Buttom | Cancel booking | Cancel booking |
-| Post Condition | Success | ERROR: "The cancellation period has been expired" |
+| Post Condition | "Cancel Booking" and update slot to "free" | ERROR: "The cancellation period has been expired" |
