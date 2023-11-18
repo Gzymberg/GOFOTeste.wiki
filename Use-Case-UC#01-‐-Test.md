@@ -12,7 +12,7 @@
 | Name | valid | invalid |
 | Email | valid | valid |
 | Password | valid | valid |
-| Number | valid | valid |
+| Phone Number | valid | valid |
 | Location | valid | valid |
 | Buttom | Continue | Continue |
 | Post Condition | OK | ERROR: invalid type "name" |
