@@ -8,7 +8,7 @@
 
 ## Decision Table
 
-| ID Decision | 1 | 2 | 3 |
+| ID Scenario | 1 | 2 | 3 |
 | --- | --- | --- | --- |
 | Playground | available | unavailable | available |
 | Time | free | free | free |
