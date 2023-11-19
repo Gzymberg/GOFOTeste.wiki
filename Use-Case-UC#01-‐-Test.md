@@ -7,7 +7,7 @@
 
 ## Decision Table
 
-| ID Decision | 1 | 2 |
+| ID Scenario | 1 | 2 |
 | --- | --- | --- |
 | Name | valid | invalid |
 | Email | valid | valid |
