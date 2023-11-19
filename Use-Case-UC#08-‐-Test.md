@@ -7,7 +7,7 @@
 
 ## Decision Table
 
-| ID Decision | 1 | 2 | 3 | 4 |
+| ID Scenario | 1 | 2 | 3 | 4 |
 | --- | --- | --- | --- | --- |
 | User ID | valid | invalid | valid | valid |
 | User Book ID | valid | valid | invalid | valid |
