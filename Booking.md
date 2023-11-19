@@ -16,7 +16,7 @@
 | 3. The player choose the free time slot | 4. The system check the playground if it is available at this time slot. |
 | 4. The player invite his team by emails | 4. The system will send email to them and details about the playground and the time slot |
 
-### Exception Flow 1: 1a. Player select unavailable playground
+### Exception Flow
 | Actor Actions | System Response |
 | --- | --- |
 | 1. The player choose unavailable playground | 2. The system refuse to book the playground and offer another one |
