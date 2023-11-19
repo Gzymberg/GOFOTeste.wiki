@@ -16,7 +16,7 @@
 | 3. The player or owner of playground, edit his info | 4. The system change them profile with new data |
 | 4. After the player have changed in his profile and system approval | 4. The system change the status of playground to available |
 
-### Exception Flow 1: 2a. The system fail on cancel the booking
+### Exception Flow
 | Actor Actions | System Response |
 | --- | --- |
 | 1. Player asks cancel his booking | 2. The system search if the period is finished the system cannot cancel or update |
