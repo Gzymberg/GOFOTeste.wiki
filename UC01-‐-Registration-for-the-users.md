@@ -19,7 +19,7 @@
 | 9. user Enter the default location | 10. system save the data until the verification | 
 | 11. user will click submmit | 12. system save the data |
 
-### Exception Flow 1: 1a. The user enters wrong login patterns
+### Exception Flow
 | Actor Actions | System Response |
 | --- | --- |
 | 1. user enter numbers in the name or wrong mail domain | 2. The system refuse to take the wrong data |
