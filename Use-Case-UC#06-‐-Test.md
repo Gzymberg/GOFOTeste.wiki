@@ -7,7 +7,7 @@
 
 ## Decision Table
 
-| ID Decision | 1 | 2 |
+| ID Scenario | 1 | 2 |
 | --- | --- | --- |
 | Search | valid | valid |
 | Near info. | Near | Not Near |
