@@ -16,7 +16,7 @@
 | 2. player add his player to his team | 3. System Send mail to this member. |
 |  | 4. System send the player replay to the team leader. |
 
-### Exception Flow 4a: The system don't repond replay from the member
+### Exception Flow
 
 | Actor Actions | System Response |
 | --- | --- |
