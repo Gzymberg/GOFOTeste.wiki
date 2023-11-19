@@ -7,7 +7,7 @@
 
 ## Decision Table
 
-| ID Decision | 1 | 2 |
+| ID Scenario | 1 | 2 |
 | --- | --- | --- |
 | Location | valid | empty |
 | Size | valid | valid |
