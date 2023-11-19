@@ -9,7 +9,7 @@
 
 ## Decision Table
 
-| ID Decision | 1 | 2 | 3 | 4 |
+| ID Scenario | 1 | 2 | 3 | 4 |
 | --- | --- | --- | --- | --- |
 | Id | valid | invalid | valid | valid |
 | Password | valid | valid | valid | invalid |
