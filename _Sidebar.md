@@ -71,15 +71,17 @@
 
 ## Use Case Tests
 
-[Use Case UC01 - Test](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Use-Case-UC%2301-%E2%80%90-Test)
+[• Use Case UC01 - Test](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Use-Case-UC%2301-%E2%80%90-Test)
 
-[Use Case UC02 - Test](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Use-Case-UC%2302-%E2%80%90-Test)
+[• Use Case UC02 - Test](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Use-Case-UC%2302-%E2%80%90-Test)
 
-[Use Case UC03 - Test](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Use-Case-UC%2303-%E2%80%90-Test)
+[• Use Case UC03 - Test](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Use-Case-UC%2303-%E2%80%90-Test)
 
-[Use Case UC04 - Test](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Use-Case-UC%2304-%E2%80%90-Test)
+[• Use Case UC04 - Test](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Use-Case-UC%2304-%E2%80%90-Test)
 
-[Use Case UC05 - Test](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Use-Case-UC%2305-%E2%80%90-Test)
+[• Use Case UC05 - Test](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Use-Case-UC%2305-%E2%80%90-Test)
 
-[Use Case UC06 - Test](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Use-Case-UC%2306-%E2%80%90-Test)
+[• Use Case UC06 - Test](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Use-Case-UC%2306-%E2%80%90-Test)
+
+[• Use Case UC07 - Test](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Use-Case-UC%2307-%E2%80%90-Test)
 
