@@ -85,3 +85,5 @@
 
 [• Use Case UC07 - Test](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Use-Case-UC%2307-%E2%80%90-Test)
 
+[• Use Case UC08 - Test](https://github.com/GuilhermeZymberg/GOFOTeste/wiki/Use-Case-UC%2308-%E2%80%90-Test)
+
