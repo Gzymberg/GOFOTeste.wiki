@@ -7,7 +7,7 @@
 
 ## Decision Table
 
-| ID Decision | 1 | 2 |
+| ID Scenario | 1 | 2 |
 | --- | --- | --- |
 | Playground Name | valid | valid |
 | Price | valid | valid |
