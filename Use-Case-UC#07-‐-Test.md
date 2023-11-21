@@ -7,10 +7,10 @@
 
 ## Decision Table
 
-| ID Scenario | 1 | 2 | 3 |
-| --- | --- | --- | --- |
-| User ID | valid | invalid | valid |
-| Report | valid | valid | valid |
-| Admin solve | Yes | Yes | No |
+| ID Scenario | 1 | 2 |
+| --- | --- | --- |
+| User ID | valid | valid |
+| Report | valid | valid |
+| Admin solve | Yes | No |
 | Buttom | Send | Send | Send |
-| Post Condition | Admin send a success mensage to the player re-active the playground | Mensage informing that user ID is not identified on system | Admin send a failure mensage to the player and Admin delete the playground |
+| Post Condition | Admin send a success mensage to the player re-active the playground | Admin send a failure mensage to the player and Admin delete the playground |
