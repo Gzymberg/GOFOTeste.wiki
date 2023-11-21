@@ -20,4 +20,4 @@
 | Actor Actions | System Response |
 | --- | --- |
 | 1. The player write wrong password or id | 2. The system asks enter your id and your password again |
-| 3. The player send the money but not enough password again | 4. The system refuse the booking and asks you that you should have enough money to the booking the playground |
+| 3. The player send the money but not enough | 4. The system refuse the booking and asks you that you should have enough money to the booking the playground |
