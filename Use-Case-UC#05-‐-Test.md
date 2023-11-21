@@ -9,7 +9,7 @@
 ## Decision Table
 
 | ID Scenario | 1 | 2 |
-| --- | --- |
+| --- | --- | --- |
 | User Id | valid | invalid |
 | Password | valid | valid | 
 | Money | enough | not enough|
