@@ -13,6 +13,20 @@
 | Size | valid | valid |
 | Available Hours | valid | valid |
 | Price per Hour | valid | valid |
-| Cancellation Period| valid | valid |
-| Buttom | Send request to admin | Send request to admin |
+| Cancellation Period | valid | valid |
 | Post Condition | Playground information page | ERROR: "Please enter the "location" |
+
+## Test Flow
+
+### Main Flow
+
+1. Instatiate Objects
+2. Setup a playground and two playground owners
+3. Add the playground owners to a playground owner list
+4. Enter the required inputs for the function
+5. Call addPlayground function from playgroundOwnerUI
+6. Assert that the playground was added to the playground owner list
+
+### Exception Flow
+
+Exception Flow wasn't programmed on the code, so if it were to be tested it would break the other tests. Therefore, the Exception Flow wasn't tested and an issue was opened about this error.
