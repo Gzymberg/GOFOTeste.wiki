@@ -20,6 +20,5 @@
 
 | Actor Actions | System Response |
 | --- | --- |
-| 1. player view player profile |  |
-| 2. player add his player to his team | 3. System Send mail to this member. |
-|  | 4. System don't respond replay from this player so it don't send replay to the team leader. |
+| 1. player view player profile |  3. System Send mail to this member. |
+| 2. player add his player to his team | 4. System don't respond replay from this player so it don't send replay to the team leader. |
