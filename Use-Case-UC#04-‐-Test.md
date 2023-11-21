@@ -9,7 +9,7 @@
 ## Decision Table
 
 | ID Scenario | 1 | 2 |
-| --- | --- | --- | --- |
+| --- | --- | --- |
 | Playground | available | unavailable |
 | Time | free | free | free |
 | Emails | valid  | invalid | 
