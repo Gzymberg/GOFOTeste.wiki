@@ -3,15 +3,15 @@
 | Scenario | 1 | 2 |
 | --- | --- | --- |
 | Scenario 1 | Main flow | |
-| Scenario 2 | Main flow | Exception flow 1 |
-| Scenario 3 | Main flow | Exception flow 2 |
+| Scenario 2 | Main flow | Exception flow |
+
 
 ## Decision Table
 
-| ID Scenario | 1 | 2 | 3 |
+| ID Scenario | 1 | 2 |
 | --- | --- | --- | --- |
-| Playground | available | unavailable | available |
+| Playground | available | unavailable |
 | Time | free | free | free |
-| Emails | valid  | valid | invalid |
-| Buttom | Book | Book | Book |
-| Post Condition | Successfull Message | Message informing that the playground is not available and offering another one | Message informing that the email is not correct |
+| Emails | valid  | invalid | 
+| Buttom | Book | Book |
+| Post Condition | Successfull Message | Mensage informing that the playground is not available and offering another one. Message informing that the email is not correct  | Message informing that the email is not correct |
