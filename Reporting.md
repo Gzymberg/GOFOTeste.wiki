@@ -13,7 +13,7 @@
 | Actor Actions | System Response |
 | --- | --- |
 | 1. The player enter his problem |  |
-| | 3. Admin solve problem so system send essage to player problem is solved and admin can re-active this playground.|
+| | 3. Admin solve problem so system send message to player problem is solved and admin can re-active this playground.|
 
 ### Exception Flow
 
