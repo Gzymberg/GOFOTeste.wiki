@@ -14,7 +14,7 @@
 | Buttom | Search | Search |
 | Post Condition | Show available playgrounds | Message informing that there's no playground near to the player location and show all playgrounds on database |
 
-## Test script
+## Test Script
 
 | Title | Info |
 | --- | --- |
