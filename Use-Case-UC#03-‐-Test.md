@@ -26,3 +26,7 @@
 6. Call cancelBooking from Playground for every day booked to clear the schedule
 7. Set playground status to available
 8. Check if freeSlots function from playground returns the same message after cancelling the booking as it did when the schedule was free
+
+### Exception Flow
+
+Not tested because the cancellation period is never checked on the code when calling cancelBooking from the playground or Cancelbooking from the player
