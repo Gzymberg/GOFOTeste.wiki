@@ -17,15 +17,18 @@
 ## Test Flow
 
 ### Main Flow 
+### Main Flow
 
-1. Instantiate Objects
-2. Setup (at least) a player, a playground owner with an eWallet, an administrator and a playground
-3. Call freeSlots from Playground and get the return string before the booking is made
-4. Book a playground for the player (UC04)
-5. cancel booking on the player's account
-6. Call cancelBooking from Playground for every day booked to clear the schedule
-7. Set playground status to available
-8. Check if freeSlots function from playground returns the same message after cancelling the booking as it did when the schedule was free
+| Title | Info |
+| --- | --- |
+| Count: | 001 |
+| Criticality: | High |
+| Test Objects | Operations refering to registration of users |
+| Test Case | Test the register of an user |
+| Pre Condition | The player booking |
+| Procedure | 1. Instantiate Objects -> 2. Setup (at least) a player, a playground owner with an eWallet, an administrator and a playground -> 3. Call freeSlots from Playground and get the return string before the booking is made -> 4. Call CancelBooking from player on the main player's account -> 5. Call cancelBooking from Playground for every day booked to clear the schedule -> 6. Set playground status to available -> 7. Check if freeSlots function from playground returns the same message after cancelling the booking as it did when the schedule was free |
+| Expected Result | The playground schedule is free |
+
 
 ### Exception Flow
 
