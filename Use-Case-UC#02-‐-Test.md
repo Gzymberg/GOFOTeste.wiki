@@ -20,12 +20,14 @@
 
 ### Main Flow
 
-1. Instatiate Objects
-2. Setup a playground and two playground owners
-3. Add the playground owners to a playground owner list
-4. Enter the required inputs for the function
-5. Call addPlayground function from playgroundOwnerUI
-6. Assert that the playground was added to the playground owner list
+| Title | Info |
+| --- | --- |
+| Count: | 001 |
+| Criticality: | High |
+| Test Objects | Operations refering to registration of playgrounds |
+| Test Case | Test the register of a playground |
+| Pre Condition | Playground and Playground owner information |
+| Procedure | 1. Instatiate Objects -> 2. Setup a playground and two playground owners (optional) -> 3. Add the playground owners to a playground owner list -> 4. Enter the required inputs for the function -> 5. Call addPlayground function from playgroundOwnerUI -> 6. Assert that the playground was added to the playground owner list |
 
 ### Exception Flow
 
