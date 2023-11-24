@@ -26,7 +26,7 @@
 | Test Objects | Operations refering to registration of users |
 | Test Case | Test the register of an user |
 | Pre Condition | The player booking |
-| Procedure | 1. Instantiate objects -> 2. Pre-enter all required inputs for the register function -> 3. Call menu -> 4. Register Playground Owner -> Login as Playground Owner -> 5. Select Add Playground Function -> 6. Enter relevant information -> 7. Login as Admin -> 8. Approve Playground -> 9. Register Player -> 10. Login as Player -> 11. Select Booking -> 12. Enter relevant information |
+| Procedure | 1. Instantiate objects -> 2. Pre-enter all required inputs for the register function -> 3. Call menu -> 4. Register Playground Owner -> Login as Playground Owner -> 5. Select Add Playground Function -> 6. Enter relevant information -> 7. Login as Admin -> 8. Approve Playground -> 9. Register Player -> 10. Login as Player -> 11. Select Booking -> 12. Enter relevant information -> 13. Select Cancel Booking -> 14. Enter relevant information -> 15. Login as Playground Owner -> 16. Select view inbox -> 17. Select Cancel Booking -> 18. Enter relevant information |
 | Expected Result | Booking was done sucessfully |
 
 
