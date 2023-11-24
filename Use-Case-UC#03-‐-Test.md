@@ -26,8 +26,8 @@
 | Test Objects | Operations refering to registration of users |
 | Test Case | Test the register of an user |
 | Pre Condition | The player booking |
-| Procedure | 1. Instantiate Objects -> 2. Setup (at least) a player, a playground owner with an eWallet, an administrator and a playground -> 3. Call freeSlots from Playground and get the return string before the booking is made -> 4. Call CancelBooking from player on the main player's account -> 5. Call cancelBooking from Playground for every day booked to clear the schedule -> 6. Set playground status to available -> 7. Check if freeSlots function from playground returns the same message after cancelling the booking as it did when the schedule was free |
-| Expected Result | The playground schedule is free |
+| Procedure | 1. Instantiate objects -> 2. Pre-enter all required inputs for the register function -> 3. Call menu -> 4. Register Playground Owner -> Login as Playground Owner -> 5. Select Add Playground Function -> 6. Enter relevant information -> 7. Login as Admin -> 8. Approve Playground -> 9. Register Player -> 10. Login as Player -> 11. Select Booking -> 12. Enter relevant information |
+| Expected Result | Booking was done sucessfully |
 
 
 ### Exception Flow
