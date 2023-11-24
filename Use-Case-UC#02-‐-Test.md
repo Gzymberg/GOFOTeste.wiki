@@ -27,9 +27,17 @@
 | Test Objects | Operations refering to registration of playgrounds |
 | Test Case | Test the register of a playground |
 | Pre Condition | Playground and Playground owner information |
-| Procedure | 1. Instatiate Objects -> 2. Setup a playground and two playground owners (optional) -> 3. Add the playground owners to a playground owner list -> 4. Enter the required inputs for the function -> 5. Call addPlayground function from playgroundOwnerUI -> 6. Assert that the playground was added to the playground owner list |
+| Procedure |1. Instantiate objects -> 2. Pre-enter all required inputs for the register function -> 3. Call menu -> 4. Register Playground Owner -> Login as Playground Owner -> 5. Select Add Playground Function -> 6. Enter relevant information |
 | Expected Result | Playground was added to the system and to the playground owner |
 
 ### Exception Flow
 
-Exception Flow wasn't programmed on the code, so if it were to be tested it would break the other tests. Therefore, the Exception Flow wasn't tested and an issue was opened about this error.
+| Title | Info |
+| --- | --- |
+| Count: | 002 |
+| Criticality: | High |
+| Test Objects | Operations refering to registration of playgrounds |
+| Test Case | Test the register of a playground |
+| Pre Condition | Playground and Playground owner information |
+| Procedure |1. Instantiate objects -> 2. Pre-enter all required inputs for the register function -> 3. Call menu -> 4. Register Playground Owner -> Login as Playground Owner -> 5. Select Add Playground Function -> 6. Enter relevant information without one of the required fields |
+| Expected Result | Playground shouldn't be added and the code return an error |
