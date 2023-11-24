@@ -27,7 +27,7 @@
 | Test Objects | Operations refering to registration of users |
 | Test Case | Test the register of an user |
 | Pre Condition | User information to enter on system |
-| Procedure | 1. Instantiate objects -> 2. Pre-enter all required inputs for the register function -> 3. Call menu |
+| Procedure | 1. Instantiate objects -> 2. Pre-enter all required inputs for the register function -> 3. Call menu -> 4. Register User with valid information |
 | Expected Result | System should have registered user with correct informations |
 
 ### Exception Flow
@@ -39,5 +39,5 @@
 | Test Objects | Operations refering to registration of users |
 | Test Case | Test register of user with incorrect name |
 | Pre Condition | User information to enter on system |
-| Procedure | 1. Instantiate objects -> 2. Pre-enter all required inputs for the register function, with name being incorrect -> 3. Call menu |
+| Procedure | 1. Instantiate objects -> 2. Pre-enter all required inputs for the register function, with name being incorrect -> 4. Register User with invalid information |
 | Expected Result | System should ask for a valid input and break function |
