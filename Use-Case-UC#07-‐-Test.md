@@ -20,7 +20,7 @@
 | Title | Info |
 | --- | --- |
 | Count: | 001 |
-| Criticality: | Low |
+| Criticality: | Medium |
 | Test Objects | Create a report about the playground |
 | Test Case | Test process of creating a report |
 | Pre Condition | The player must be register in system |
@@ -30,7 +30,7 @@
 | Title | Info |
 | --- | --- |
 | Count: | 002 |
-| Criticality: | Low |
+| Criticality: | Medium |
 | Test Objects | Create a report about the playground |
 | Test Case | Test process of creating a report |
 | Pre Condition | The player must be register in system |
