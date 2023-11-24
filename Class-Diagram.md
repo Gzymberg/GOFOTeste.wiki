@@ -1,1 +1,1 @@
-![](https://i.imgur.com/M531eaw.png)
+![image](https://github.com/GuilhermeZymberg/GOFOTeste/assets/73030689/686d2bae-86fd-4d7f-8ff1-9bfb46d04bba)
