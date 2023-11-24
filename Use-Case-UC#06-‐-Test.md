@@ -33,5 +33,5 @@
 | Test Objects | Operations refering to search of playgrounds |
 | Test Case | Test the search of nearby playgrounds |
 | Pre Condition | The player must be register in system to search for playground |
-| Procedure | 1. Initialization of the playground's schedule -> 2. Initialization of a playground in sbc -> 3. Instantiated an Admin user -> 4. Requested the approval of the playground -> 5. Admin approves the playgrounds -> 6. User searchs for playgrounds in "sp" -> 7. Application returns a error message saying that there is no playground at that location |
+| Procedure | 1. Player access the menu -> 2. Player choose option 11 -> 3. System shows places where there are registered playgrounds -> 4. Player types a location -> 5. System shows that there are no playgrounds at that location |
 | Expected Result | A list of all registered playgrounds |
