@@ -26,10 +26,10 @@
 | Test Objects | Operations refering to booking of a playground |
 | Test Case | Test the booking of a playground |
 | Pre Condition | A team of players, a playground owner, an administrator and a playground properly registered |
-| Procedure | 1. Form a team with all three players -> 2. Get player balance before booking -> 3. Enter required inputs for the function -> 4. Call bookByName from administrator and assert that the initial balance minus the expected cost is equal to the current balance minus cost returned from bookByName -> 5. Send an email to every team member with the booking details -> 6. Check every team member inbox and assert that the expected message is in their inbox |
-| Expected Result | Cost from booking should be properly calculated and emails should be properly sent |
+| Procedure | 1. Instantiate objects -> 2. Pre-enter all required inputs for the register function -> 3. Call menu -> 4. Register Playground Owner -> Login as Playground Owner -> 5. Select Add Playground Function -> 6. Enter relevant information -> 7. Login as Admin -> 8. Approve Playground -> 9. Register Player -> 10. Login as Player -> 11. Select Booking -> 12. Enter relevant information |
+| Expected Result | Cost from booking should be properly calculated, emails not sent and team not created |
 
-### Exception Flow
+### Exception Flow 01
 
 | Title | Info |
 | --- | --- |
@@ -37,6 +37,11 @@
 | Criticality: | High |
 | Test Objects | Operations refering to booking of a playground |
 | Test Case | Test the booking of a playground |
-| Pre Condition | A team of players, a playground owner, an administrator and a playground properly registered |
-| Procedure | 1. Change playground status to not available -> 2. Enter required inputs for the function -> 3. Check if function doesn't return expected result, if it does the exception doesn't work |
+| Pre Condition | A player, a playground owner, an administrator and a playground properly registered |
+| Procedure | A team of players, a playground owner, an administrator and a playground properly registered |
+| Procedure | 1. Instantiate objects -> 2. Pre-enter all required inputs for the register function -> 3. Call menu -> 4. Register Playground Owner -> Login as Playground Owner -> 5. Select Add Playground Function -> 6. Enter relevant information with playground not available -> 7. Login as Admin -> 8. Approve Playground -> 9. Register Player -> 10. Login as Player -> 11. Select Booking -> 12. Enter relevant information |
 | Expected Result | Function should stop and return an incorrect value |
+
+### Exception Flow 02
+
+Exception not programmed because there's no function to send emails in the UI, so there's no point in creating a team if I can't send them emails about the booking. Also, email won't be send automatically after booking.
